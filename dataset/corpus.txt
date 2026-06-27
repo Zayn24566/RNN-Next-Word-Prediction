@@ -1,0 +1,15 @@
+Machine learning is a branch of artificial intelligence.
+Artificial intelligence helps machines learn from data.
+Deep learning is a subset of machine learning.
+Neural networks are inspired by the human brain.
+Recurrent neural networks process sequential data.
+Long short term memory networks solve long term dependency problems.
+Python is widely used for machine learning projects.
+TensorFlow is a popular deep learning framework.
+Keras makes building neural networks simple.
+Data science combines statistics and programming.
+Students learn artificial intelligence through practical projects.
+Natural language processing helps computers understand text.
+Artificial intelligence is transforming industries.
+Machine learning models improve with more data.
+Deep learning powers image recognition and language models.
